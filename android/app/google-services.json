@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "234418814413",
+    "firebase_url": "https://cet177quiz-default-rtdb.firebaseio.com",
+    "project_id": "cet177quiz",
+    "storage_bucket": "cet177quiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234418814413:android:c77843f7ba0f2f13c79884",
+        "android_client_info": {
+          "package_name": "com.example.cet177quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4_y-vRJ2juetk9bpiILM-JLKyNB1Dj6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
